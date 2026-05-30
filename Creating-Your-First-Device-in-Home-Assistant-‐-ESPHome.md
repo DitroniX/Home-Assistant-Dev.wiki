@@ -105,7 +105,9 @@ Give your device a meaningful name
 
 ![](https://github.com/DitroniX/Home-Assistant-Dev/blob/main/Datasheets%20and%20Information/Example%20of%20Naming.png)
 
-Select the ESP device, normally ESP32-C6
+Select the ESP device, normally ESP32-C6.  
+
+[For ESP32-C5, also see this page for reference.](https://github.com/DitroniX/Home-Assistant-Dev/wiki/Adding--an-ESP32%E2%80%90C5-into-ESPHome)
 
 ![](https://github.com/DitroniX/Home-Assistant-Dev/blob/main/Datasheets%20and%20Information/Example%20of%20MCU%20Selection.png)
 
