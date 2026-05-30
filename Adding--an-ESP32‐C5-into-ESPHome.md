@@ -1,4 +1,4 @@
-ESPHome fully supports the later ESP32-C5, which is great as it give you both 2.4GHz and 5GHz Wi-Fi.
+ESPHome fully supports the later ESP32-C5, which is great as it gives you both 2.4GHz and 5GHz Wi-Fi.
 
 #### ESP-IDF framework
 
