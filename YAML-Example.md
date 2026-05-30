@@ -1,4 +1,4 @@
-An example YAML file will look something like this.
+An [example YAML file](https://github.com/DitroniX/Home-Assistant-Dev/blob/main/YAML%20Examples/epem-atm90e36.yaml) will look something like this.
 
 External Component
 
