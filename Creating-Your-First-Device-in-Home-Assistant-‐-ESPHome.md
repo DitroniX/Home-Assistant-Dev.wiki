@@ -82,7 +82,7 @@ To configure the secrets file, you need to:
 
 ![ESPHome Secrets Editor](https://github.com/DitroniX/Home-Assistant-Dev/blob/main/Datasheets%20and%20Information/Home%20Assistant%20-%20ESPHome%20-%20Secrets%20Editor.png)
 
-Edit the Wi-Fi settings and lick 'Save'.  That is it, all done!
+Edit the Wi-Fi settings and click [Save].  That is it, all done!
 
 #### YAML
 
