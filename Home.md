@@ -1,5 +1,23 @@
-## Home Assistant Development and Integration - Wiki
+# DitroniX Home Assistant and ESPHome
 
-This repository is for integration to Home Assistant using the ESPHome Components.
+Use this guide to connect supported DitroniX boards to Home Assistant, see readings on a dashboard and build automations around the entities the board exposes.
 
-The development and integration repository is work in progress as various projects evolve.
+[Home Assistant brochure](https://ditronix.github.io/projects/home-assistant/brochure/) · [ESPHome code catalogue](https://github.com/DitroniX/Home-Assistant-Dev/tree/main/YAML%20Examples)
+
+## Choose an integration
+
+| Project | Example and documentation |
+| --- | --- |
+| WREN C5 | [ESPHome YAML and setup notes](https://github.com/DitroniX/Home-Assistant-Dev/tree/main/YAML%20Examples/WREN%20C5) · [WREN Home Assistant and ESPHome guide](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Home-Assistant-and-ESPHome.html) |
+| IPEM SIX | [Six-channel, single-phase example and setup notes](https://github.com/DitroniX/Home-Assistant-Dev/tree/main/YAML%20Examples/IPEM%20SIX) · [IPEM SIX documentation](https://ditronix.github.io/projects/ipem-six/) |
+| EPEM ATM90E36 | [EPEM example](https://github.com/DitroniX/Home-Assistant-Dev/tree/main/YAML%20Examples/EPEM%20ATM90E36) · [External metering component](https://github.com/DitroniX/Home-Assistant-Dev/tree/main/components/ATM90E36) |
+| IBEM C3 | [Development examples](https://github.com/DitroniX/Home-Assistant-Dev/tree/main/YAML%20Examples/IBEM%20C3) |
+| TCA6408A | [GPIO expander examples](https://github.com/DitroniX/Home-Assistant-Dev/tree/main/YAML%20Examples/TCA6408A) |
+
+## Get started
+
+- [[Create your first device|Creating-Your-First-Device-in-Home-Assistant-‐-ESPHome]]
+- [[ESP32-C5 setup notes|Adding--an-ESP32‐C5-into-ESPHome]]
+- [[Choose an ESPHome YAML example|YAML-Example]]
+
+Use the example for the board and hardware revision you have. Configure your own credentials, validate the YAML in ESPHome and test the board before relying on automated control.
