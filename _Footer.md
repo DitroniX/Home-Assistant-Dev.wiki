@@ -4,8 +4,8 @@
 
 | Project resources | Community and support |
 | --- | --- |
-| [YAML examples](https://github.com/DitroniX/Home-Assistant-Dev/tree/main/YAML%20Examples) for board setup | [Discussions](https://github.com/DitroniX/Home-Assistant-Dev/discussions) for questions and feedback |
-| [ESPHome components](https://github.com/DitroniX/Home-Assistant-Dev/tree/main/components) for supported examples | [Issues](https://github.com/DitroniX/Home-Assistant-Dev/issues) for bug reports and fixes |
+| [YAML examples](https://ditronix.github.io/code/Home-Assistant-Dev/YAML%20Examples/) for board setup | [Discussions](https://github.com/DitroniX/Home-Assistant-Dev/discussions) for questions and feedback |
+| [ESPHome components](https://ditronix.github.io/code/Home-Assistant-Dev/components/) for supported examples | [Issues](https://github.com/DitroniX/Home-Assistant-Dev/issues) for bug reports and fixes |
 | [Datasheets and information](https://github.com/DitroniX/Home-Assistant-Dev/tree/main/Datasheets%20and%20Information) | [Contact DitroniX](https://ditronix.net/pages/contact) |
 
 [Hackster](https://www.hackster.io/DitroniX) · [X / Twitter](https://twitter.com/DitroniX) · [LinkedIn](https://www.linkedin.com/in/g8puo/) · [Support the STEM projects](https://www.buymeacoffee.com/DitroniX)
