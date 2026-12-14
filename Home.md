@@ -1,5 +1,7 @@
 # DitroniX Home Assistant and ESPHome
 
+[Read the project updates](Updates).
+
 Use this guide to connect supported DitroniX boards to Home Assistant, see readings on a dashboard and build automations around the entities the board exposes.
 
 [Home Assistant brochure](https://ditronix.github.io/projects/home-assistant/brochure/) · [ESPHome code catalogue](https://ditronix.github.io/code/Home-Assistant-Dev/YAML%20Examples/)
