@@ -18,8 +18,8 @@ Use this guide to connect supported DitroniX boards to Home Assistant, see readi
 
 ## Get started
 
-- [[Create your first device|Creating-Your-First-Device-in-Home-Assistant-‐-ESPHome]]
-- [[ESP32-C5 setup notes|Adding--an-ESP32‐C5-into-ESPHome]]
+- [[Create your first device|Creating-Your-First-Device-in-Home-Assistant---ESPHome]]
+- [[ESP32-C5 setup notes|Adding--an-ESP32-C5-into-ESPHome]]
 - [[Choose an ESPHome YAML example|YAML-Example]]
 
 Use the example for the board and hardware revision you have. Configure your own credentials, validate the YAML in ESPHome and test the board before relying on automated control.

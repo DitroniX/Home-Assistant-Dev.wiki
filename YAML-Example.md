@@ -8,4 +8,4 @@
 
 Open the example in ESPHome Device Builder, enter your own secrets and validate the configuration. Review any `external_components` entry in the selected example before installing it.
 
-[Home Assistant brochure](https://ditronix.github.io/projects/home-assistant/brochure/) · [[First device setup|Creating-Your-First-Device-in-Home-Assistant-‐-ESPHome]]
+[Home Assistant brochure](https://ditronix.github.io/projects/home-assistant/brochure/) · [[First device setup|Creating-Your-First-Device-in-Home-Assistant---ESPHome]]
