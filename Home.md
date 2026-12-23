@@ -4,6 +4,12 @@
 
 Use this guide to connect supported DitroniX boards to Home Assistant, see readings on a dashboard and build automations around the entities the board exposes.
 
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Getting started](https://docs.ditronix.net/projects/home-assistant/Creating-Your-First-Device-in-Home-Assistant---ESPHome) · [YAML examples](https://docs.ditronix.net/code/Home-Assistant-Dev/YAML%20Examples/) · [Components](https://docs.ditronix.net/code/Home-Assistant-Dev/components/) · [Discussions](https://github.com/DitroniX/Home-Assistant-Dev/discussions)
+<!-- /ditronix-guide-links -->
+
 [Home Assistant brochure](https://ditronix.github.io/projects/home-assistant/brochure/) · [ESPHome code catalogue](https://ditronix.github.io/code/Home-Assistant-Dev/YAML%20Examples/)
 
 ## Choose an integration
