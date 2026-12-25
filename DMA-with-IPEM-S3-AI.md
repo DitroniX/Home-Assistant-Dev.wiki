@@ -1,6 +1,6 @@
 # DMA with IPEM S3-AI
 
-[DMA Basics](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode) Â· [DMA Examples and Testing](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Examples) Â· [S3 DMA firmware and PC tools](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/tree/main/Code/DMA)
+[DMA Basics](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode) · [DMA Examples and Testing](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Examples) · [S3 DMA firmware and PC tools](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/tree/main/Code/DMA)
 
 DMA means Direct Memory Access. The ATM90E36A on the IPEM S3-AI uses DMA mode to send raw voltage/current samples over SPI, with the metering IC acting as master. This is different from ordinary ESPHome meter polling, where the ESP32 asks for calculated RMS, power and energy registers.
 
@@ -12,7 +12,7 @@ The [ESPHome examples](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ether
 
 ## Hardware setup comes first
 
-With all power disconnected, set **PM0 and PM1 High / Normal mode**, pins **1â€“2 on both**. For GPIO42-controlled switching, **remove JP9 completely**, leaving its three pins open. The [S3 visual guide](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode) shows fixed SPI, fixed DMA and removed-jumper operation. Do not drive GPIO42 against a fitted shunt.
+With all power disconnected, set **PM0 and PM1 High / Normal mode**, pins **1–2 on both**. For GPIO42-controlled switching, **remove JP9 completely**, leaving its three pins open. The [S3 visual guide](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode) shows fixed SPI, fixed DMA and removed-jumper operation. Do not drive GPIO42 against a fitted shunt.
 
 ## What Home Assistant can display
 
