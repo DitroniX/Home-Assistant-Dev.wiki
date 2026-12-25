@@ -1,18 +1,23 @@
 # DMA with IPEM S3-AI
 
-[DMA Basics](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode) · [DMA Examples and Testing](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Examples) · [S3 DMA firmware and PC tools](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/tree/main/Code/DMA)
+[DMA Basics](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode) · [DMA Examples and Testing](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Examples) · [S3 DMA firmware and PC tools](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/DMA/)
 
 DMA means Direct Memory Access. The ATM90E36A on the IPEM S3-AI uses DMA mode to send raw voltage/current samples over SPI, with the metering IC acting as master. This is different from ordinary ESPHome meter polling, where the ESP32 asks for calculated RMS, power and energy registers.
 
 ## Where the firmware lives
 
-**The IPEM S3-AI repository is the home for all DMA firmware.** Its [`Code/DMA/`](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/tree/main/Code/DMA) folder groups the Arduino-framework PlatformIO example, ESPHome variants, shared meter driver, PC tools and documentation. This repository cross-references that source instead of maintaining a second firmware copy.
+**The IPEM S3-AI repository is the home for all DMA firmware.** Its [`Code/DMA/`](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/DMA/) folder groups the Arduino-framework PlatformIO example, ESPHome variants, shared meter driver, PC tools and documentation. This repository cross-references that source instead of maintaining a second firmware copy.
 
-The [ESPHome examples](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/tree/main/Code/DMA/WIP/ESPHome) cover normal registers, fixed passive DMA and GPIO-controlled switching. A custom receive component is needed; the ordinary ATM register component cannot keep polling the same interface while the ATM is transmitting as master.
+The [ESPHome examples](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/DMA/WIP/ESPHome/) cover normal registers, fixed passive DMA and GPIO-controlled switching. A custom receive component is needed; the ordinary ATM register component cannot keep polling the same interface while the ATM is transmitting as master.
 
 ## Hardware setup comes first
 
-With all power disconnected, set **PM0 and PM1 High / Normal mode**, the **bottom pairs, pins 1-2 on both** (PM pin 1 is at the bottom). For GPIO42-controlled switching, **remove JP9 completely**, leaving its three pins open. The [S3 visual guide](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode) shows fixed SPI, fixed DMA and removed-jumper operation. Do not drive GPIO42 against a fitted shunt.
+1. **Disconnect all power** before moving jumpers.
+2. Set **PM0 and PM1 High / Normal mode** using the bottom pairs, pins 1-2 on both. PM pin 1 is at the bottom. See the [PM setup graphic](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode#getting-going-power-mode-first-then-jp9).
+3. For GPIO42-controlled switching, **remove JP9 completely**, leaving its three pins open. The [JP9 visual guide](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode#jp9-interface-mode-selection--visual-guide) shows each interface mode.
+4. Check the selected setup before reconnecting power. Do not drive GPIO42 against a fitted shunt.
+
+The [ESPHome preparation guide](https://docs.ditronix.net/code/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/Code/DMA/WIP/ESPHome/) explains which YAML matches each jumper setup and what to validate before uploading.
 
 ## What Home Assistant can display
 
