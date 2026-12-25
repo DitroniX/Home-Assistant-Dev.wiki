@@ -27,6 +27,8 @@ Home Assistant is useful for status, register readings, capture buttons and diag
 
 The Arduino/PlatformIO switchable example was physically tested with voltage sensing connected and the CT load off. Register R/W/restore, SPI speed checks, selected DMA formats and a serial waveform preview passed. Physical testing corrected the receive input to GPIO5 and found a tight-frame receiver timing limitation; see [measured output and supported formats](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Examples).
 
+A further [CT1 load and rectifier-feed comparison](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Waveform-Comparisons) records two additional Arduino captures. The observed voltage-waveform change is documented without assigning a confirmed cause.
+
 **ESPHome hardware validation remains pending.** Earlier handover builds compiled, but the corrected shared core and integration have not yet been retested on the board under ESPHome. Check the YAML, configure network/API/OTA authentication for your installation, and flash one firmware at a time.
 
 Start with the tested S3 bench example before adding Home Assistant control. Further integration examples will be added here as they are validated.
