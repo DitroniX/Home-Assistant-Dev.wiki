@@ -37,6 +37,10 @@ Use this guide to connect supported DitroniX boards to Home Assistant, see readi
 | IBEM C3 | [Development examples](https://ditronix.github.io/code/Home-Assistant-Dev/YAML%20Examples/IBEM%20C3/) |
 | TCA6408A | [GPIO expander examples](https://ditronix.github.io/code/Home-Assistant-Dev/YAML%20Examples/TCA6408A/) |
 
+## DMA with IPEM S3-AI
+
+[DMA overview and ESPHome context](DMA-with-IPEM-S3-AI) · [S3 firmware and working examples](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor/tree/main/Code/DMA)
+
 ## Get started
 
 - [[Create your first device|Creating-Your-First-Device-in-Home-Assistant---ESPHome]]
