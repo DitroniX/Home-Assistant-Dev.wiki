@@ -12,7 +12,7 @@ The [ESPHome examples](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ether
 
 ## Hardware setup comes first
 
-With all power disconnected, set **PM0 and PM1 High / Normal mode**, pins **1–2 on both**. For GPIO42-controlled switching, **remove JP9 completely**, leaving its three pins open. The [S3 visual guide](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode) shows fixed SPI, fixed DMA and removed-jumper operation. Do not drive GPIO42 against a fitted shunt.
+With all power disconnected, set **PM0 and PM1 High / Normal mode**, the **bottom pairs, pins 1-2 on both** (PM pin 1 is at the bottom). For GPIO42-controlled switching, **remove JP9 completely**, leaving its three pins open. The [S3 visual guide](https://docs.ditronix.net/projects/ipem-s3-ai/ATM90E36A-DMA-Mode) shows fixed SPI, fixed DMA and removed-jumper operation. Do not drive GPIO42 against a fitted shunt.
 
 ## What Home Assistant can display
 
